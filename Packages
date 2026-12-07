@@ -566,6 +566,28 @@ MD5sum: 3a21d70778d76adae6cfa83422a9a6e7
 SHA1: a6c768ffd6d7704de75092fed48c68fa152cba51
 SHA256: 83f25c0e2653a332f9a7b7cc432c4af430e079a362a8762a2b9f46147f8f17e4
 
+Package: com.zege.liquidglaze
+Name: 液态琉璃 Liquid Glaze
+Version: 2.0.0-335
+Architecture: iphoneos-arm64e
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Maintainer: 泽哥有道理
+Author: 泽哥有道理
+Section: Tweaks
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+Priority: optional
+Filename: debs/com.zege.liquidglaze_2.0.0-335_iphoneos-arm64e.deb
+Size: 5470104
+MD5sum: cb54d983300b998997756c2ef6a0bde1
+SHA1: d967342fdf8f29339279b707b657ecb8572b9d7e
+SHA256: 3a382d5b9f66eadc01fc9302c8eb209823fa03d996e1151fb4cadb539ee6436c
+
 Package: iya.banana.ios27animation
 Name: iOS27 Animation
 Description: iOS27-inspired system animations for iOS15-18.
