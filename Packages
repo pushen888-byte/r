@@ -682,6 +682,25 @@ MD5sum: a5cd6630afce98aac2673ebac63b9d3f
 SHA1: 6f8c929cb7495a086482678375dc8cb96e8cec93
 SHA256: c5995b044b3204bfb3a2078f5fc6711af42d07ea6d4b43374a153548910f713b
 
+Package: local.amap.twotabs
+Section: Tweaks
+Maintainer: 祁厅长
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Depends: mobilesubstrate
+Pre-Depends: rootless-compat (>= 0.9)
+Description: 人民的高德，不忘初心砥砺前行
+Name: 人民的高德
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Priority: optional
+Filename: debs/人民的高德_1.3.2_iphoneos-arm64e.deb
+Size: 1092404
+MD5sum: edf846cba2167a96bef07c07b35482ca
+SHA1: 09bef14f62b6c52122dcce2f16c50113e47bed25
+SHA256: bddf262719053597d3813b6b9800754f8fd82352099e73d16a26411f88fecbfa
+
 Package: com.axs.ios16dao
 Name: ios16~17动态岛
 Description: 一款市面上最优秀、功能最完整、最稳定的灵动岛插件。付费插件，150缘，授权校验联系:VCR66T
