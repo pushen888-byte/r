@@ -809,6 +809,25 @@ MD5sum: c954751af2b3f095f2f3251da342b4b8
 SHA1: 5ef51e64dded09bbe5d9aa8968d359702265bf71
 SHA256: 8a666e9c71ac86ad07e0d731f7264aa42bf47989c51595ac271954451afd9a0c
 
+Package: byg.iosios.net.battman
+Version: 1.1.0.2
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 12.0), cy+model.iphone (>= 10.1) | cy+model.ipad (>= 8.1), libintl8 | libintl
+Architecture: iphoneos-arm64e
+Name: Battman电池助手
+Author: Torrekie
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 一款电池助手插件，可以查看电池健康度，充电次数，充电效率，电池温度等等，安装之后在桌面上，直接打开即可！可能部分功能闪退，等后续更新！搬运工源，永久免费！
+Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
+Filename: debs/电池助手1.1.0.2.deb
+Size: 2949894
+MD5sum: 24e4968d159023f9ed6fbd5a45bd3ffa
+SHA1: 94ff0728aad6ca3884036823164ba464b535a356
+SHA256: 6ffdae451a58b4599bf07a38c8eb7e18b2a4e827aa363ab64f7bd886f7cede6b
+
 Package: com.flex2areo.apptools15rootless
 Name: AppTools15-17(Rootless)
 Depends: mobilesubstrate
