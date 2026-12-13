@@ -52,7 +52,33 @@ jobs:
           gzip -nfk Packages
           bzip2 -fk Packages
 
-          printf 'Origin: 时间源\nLabel: 时间源\nSuite: stable\nCodename: sileo\nArchitectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e\nComponents: main\nDescription: 时间源\n' > Release
+          # Release 必须带 Date + 校验和，否则 Sileo/APT 认为源未变化，
+          # 会一直使用本地缓存的旧 Packages —— 新上传的包就不显示。
+          python3 - <<'PY'
+          import hashlib, os, email.utils, time
+          files = ['Packages', 'Packages.gz', 'Packages.bz2']
+          def dig(fn, algo):
+              h = hashlib.new(algo)
+              h.update(open(fn, 'rb').read())
+              return h.hexdigest()
+          lines = [
+              'Origin: 时间源',
+              'Label: 时间源',
+              'Suite: stable',
+              'Codename: sileo',
+              'Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e',
+              'Components: main',
+              'Description: 时间源',
+              'Date: ' + email.utils.formatdate(time.time(), usegmt=True),
+          ]
+          for algo, label in (('md5', 'MD5Sum'), ('sha1', 'SHA1'), ('sha256', 'SHA256')):
+              lines.append(label + ':')
+              for f in files:
+                  lines.append(' %s %16d %s' % (dig(f, algo), os.path.getsize(f), f))
+          open('Release', 'w').write('\n'.join(lines) + '\n')
+          print(open('Release').read())
+          PY
+
           printf '<!doctype html><meta charset=utf-8><meta name=viewport content=width=device-width><title>时间源</title><h1>时间源</h1><p>添加此地址到 Sileo。</p>' > index.html
 
       - name: Publish to gh-pages
