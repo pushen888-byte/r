@@ -5,3 +5,16 @@ Codename: sileo
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 时间源
+Date: Sun, 13 Dec 2026 03:38:17 GMT
+MD5Sum:
+ f9d24bde91188d4097dd8eacdc764c6c            43714 Packages
+ 58c568995bad257e0166293dc0dc61c7            16621 Packages.gz
+ fd57b7c6da3151e7dcf57d7d27260347            14697 Packages.bz2
+SHA1:
+ 91b09939e7d93c221ff4a6223afb46c6e59d40c0            43714 Packages
+ 06226846e065b505e708791264f4961ceb6b7626            16621 Packages.gz
+ 855cece92bf820d2a5c823e966223eacc39f8d8f            14697 Packages.bz2
+SHA256:
+ b54269e7ba7d92ea2df84ae2fa858b88274ed111eac20db5a386c41e25decdef            43714 Packages
+ 8846e75d720462ff769903a004fb8af34db6a793fac2f0f4e110f7aa61a6af20            16621 Packages.gz
+ a5f28dcc25dd0c4c6f00911840dc7ca084aab174cfceb4d5ab90ba9f329c435e            14697 Packages.bz2
