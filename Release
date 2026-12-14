@@ -1,0 +1,20 @@
+Origin: 时间源
+Label: 时间源
+Suite: stable
+Codename: sileo
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 时间源
+Date: Mon, 14 Dec 2026 18:49:56 GMT
+MD5Sum:
+ 1ef68c6437bde957935c4c5a0fab5d49            44647 Packages
+ 00deb185dc7f8d45c34ad0cc65afd391            16975 Packages.gz
+ c1f2120863d7aab77ef77071cb28c5eb            15000 Packages.bz2
+SHA1:
+ 815c66f135eccb408171b9825445efde43a5802a            44647 Packages
+ 2dd959f23bfa78e2767283c55e76b286aa3ba8dd            16975 Packages.gz
+ 8513181579501110b92cb7549f72166445417ef1            15000 Packages.bz2
+SHA256:
+ 6a61a70ec6dd6dcb57531876e02be4d7c3661cd5d4a383c1dc56ef84905c6f37            44647 Packages
+ 29a9c3964c508dbefbaf10ba739b2dc90c2bc19ff439c6361138f555b4ee855c            16975 Packages.gz
+ e13910d37743f32580177ce079d634905004c5802b62d7a0c32724cf096e80f1            15000 Packages.bz2
