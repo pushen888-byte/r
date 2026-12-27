@@ -494,6 +494,40 @@ MD5sum: a2e13f311f3651ef275401b93bfc3474
 SHA1: 8613d2898f6f56d5006c0629d3fc25df23f43f8b
 SHA256: 5abe8f0ccc8114eaaa0d12e9dff72e04757f887cecf3b5e2474d90fe058a85a7
 
+Package: com.stobhk.keyboardprewarm
+Name: KeyboardPrewarm
+Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法（iOS 15+，rootless / roothide 双包）
+Maintainer: shm
+Author: shm
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.15
+Installed-Size: 468
+Priority: optional
+Filename: debs/com.stobhk.keyboardprewarm_1.0.15_iphoneos-arm64.deb
+Size: 39298
+MD5sum: 5d9c0ee242f9cb634f348028a3aa6ab6
+SHA1: 8536d1a880ac9809c5f55577a2c7d8baa3e7d22f
+SHA256: 9b1f2e1a35c5f71a6ea8bb5b7050bc0d4eee9ee80e810f93f97297c01111114e
+
+Package: com.stobhk.keyboardprewarm
+Name: KeyboardPrewarm
+Description: 注销/重启 SpringBoard 后自动预热所选第三方输入法（iOS 15+，rootless / roothide 双包）
+Maintainer: shm
+Author: shm
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.15
+Installed-Size: 468
+Priority: optional
+Filename: debs/com.stobhk.keyboardprewarm_1.0.15_iphoneos-arm64e.deb
+Size: 39240
+MD5sum: 891992295a2c151112e33302c473d113
+SHA1: 8fe5606c9d6b132d72cd3bbc9b26d7813379faf7
+SHA256: 456e38a91b229d806b19d4ffadf018e32bc7b8e62e85cd0c9ef2107a35becd54
+
 Package: com.yaowell.cellbell
 Name: CellBell
 Depends: mobilesubstrate

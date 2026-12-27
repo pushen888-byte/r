@@ -5,16 +5,16 @@ Codename: sileo
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 时间源
-Date: Mon, 14 Dec 2026 18:49:56 GMT
+Date: Sun, 27 Dec 2026 21:22:04 GMT
 MD5Sum:
- 1ef68c6437bde957935c4c5a0fab5d49            44647 Packages
- 00deb185dc7f8d45c34ad0cc65afd391            16975 Packages.gz
- c1f2120863d7aab77ef77071cb28c5eb            15000 Packages.bz2
+ d585109b12f5834a072aadba3759b425            45833 Packages
+ c36bc1ea885f50a0aa33b08551413dbc            17317 Packages.gz
+ dd999fa4d5c7edd4276f69283666388a            15251 Packages.bz2
 SHA1:
- 815c66f135eccb408171b9825445efde43a5802a            44647 Packages
- 2dd959f23bfa78e2767283c55e76b286aa3ba8dd            16975 Packages.gz
- 8513181579501110b92cb7549f72166445417ef1            15000 Packages.bz2
+ b1eb2637a21cd330879a0c685115d20288075ad1            45833 Packages
+ df1edc64a3ad4d7a11166b1bf4f15151b75248a4            17317 Packages.gz
+ 2cbd1047f56fac19937604c41516c05c487e6de4            15251 Packages.bz2
 SHA256:
- 6a61a70ec6dd6dcb57531876e02be4d7c3661cd5d4a383c1dc56ef84905c6f37            44647 Packages
- 29a9c3964c508dbefbaf10ba739b2dc90c2bc19ff439c6361138f555b4ee855c            16975 Packages.gz
- e13910d37743f32580177ce079d634905004c5802b62d7a0c32724cf096e80f1            15000 Packages.bz2
+ 164ebf932825186ef6770f966b8bf8c1e148669d8a377ffbee841e61412031ff            45833 Packages
+ e5181ebc84edb6bc10586f83126a78af903833ddbdfc8fefdb0e751345d2b6db            17317 Packages.gz
+ adf34d7dc80034cd599510e21a11dee6c974480ec3af47211b28def4164f76f1            15251 Packages.bz2
