@@ -408,6 +408,27 @@ MD5sum: b4113db2033c2cf030f5ad0f445396b7
 SHA1: 193c673eda071016fbe44c020690b79c27228a7a
 SHA256: 2d97773cdeced158c3dbc4421825f54e3faa205f58022a5a693a913dc972efa6
 
+Package: com.sahinkaa.noshutterscreenshotsounds
+Name: No Shutter & Screenshot Sounds
+Description: Silence camera shutter and screenshot sounds regardless of the ringer switch. iOS 15-26.
+Author: sahinkaa
+Maintainer: sahinkaa
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 216
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.noshutterscreenshotsounds.png
+Homepage: https://github.com/sahinkaa/NoShutterAndScreenshotSounds
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.noshutterscreenshotsounds.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.noshutterscreenshotsounds.json
+Priority: optional
+Filename: debs/com.sahinkaa.noshutterscreenshotsounds_1.0_iphoneos-arm64e.deb
+Size: 50700
+MD5sum: f52cb28c8511b1ededef2d509a27eb36
+SHA1: 38fd69c8f42a896b370283379f076dc9a6532a97
+SHA256: 3c0e5eb11a7d18750104ff240e015c943f6f53517c7e318166b6373f74c6afb5
+
 Package: com.sini921.quickappskill
 Name: QuickAppsKill(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
